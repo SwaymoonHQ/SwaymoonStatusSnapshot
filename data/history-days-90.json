@@ -1,13 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-01",
-      "startAt": 1788192000000,
-      "endAt": 1788278400000,
-      "level": "ok",
-      "incidents": []
-    },
-    {
       "date": "2026-09-02",
       "startAt": 1788278400000,
       "endAt": 1788364800000,
@@ -5073,6 +5066,59 @@
         {
           "id": "e3faa903-4f81-4fe4-99d5-2e73f8f83b9a",
           "title": "问卷不可用",
+          "severity": "major"
+        },
+        {
+          "id": "3a1fc57c-d525-4952-a4b3-48e8f95b56c8",
+          "title": "通行账户不可用",
+          "severity": "major"
+        },
+        {
+          "id": "147fa38d-5188-48bb-bb04-65033b829f90",
+          "title": "开发者门户不可用",
+          "severity": "major"
+        },
+        {
+          "id": "4de5ea52-690f-4984-8f0c-6be390ee5f66",
+          "title": "文档中心不可用",
+          "severity": "major"
+        },
+        {
+          "id": "fddd2bf2-7992-49cc-9079-f3c3fa80e25b",
+          "title": "报告问题门户不可用",
+          "severity": "major"
+        },
+        {
+          "id": "634a00c7-6f62-4b57-bbbc-09e163a1a4f3",
+          "title": "网页地图不可用",
+          "severity": "major"
+        },
+        {
+          "id": "8d75e4de-9952-4b3c-b2bf-ce5f0f034959",
+          "title": "管理台不可用",
+          "severity": "major"
+        },
+        {
+          "id": "4972dafa-da28-4b1a-a020-844de684a7d1",
+          "title": "问卷不可用",
+          "severity": "major"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "startAt": 1795968000000,
+      "endAt": 1796054400000,
+      "level": "major",
+      "incidents": [
+        {
+          "id": "3dadac7c-b4b9-4943-beb8-38dd47c6a236",
+          "title": "边缘节点（杭州）宕机事故",
+          "severity": "major"
+        },
+        {
+          "id": "97d0aa74-65cc-4af3-a5ac-e224676a8938",
+          "title": "边缘节点（杭州）宕机事故",
           "severity": "major"
         },
         {
