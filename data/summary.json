@@ -1,262 +1,107 @@
 {
-  "overall": "major_outage",
-  "probedAt": 1796120700183,
+  "overall": "operational",
+  "probedAt": 1796121001814,
   "edge": "hangzhou",
   "components": [
     {
       "id": "passport",
       "group": "products",
       "nameKey": "component.passport",
-      "status": "major_outage",
+      "status": "operational",
       "message": "",
       "origin": {
         "ok": true,
-        "latencyMs": 108,
+        "latencyMs": 128,
         "reason": "Origin server (Jiangsu) reachable",
         "edge": "hangzhou",
-        "probedAt": 1796120700183
+        "probedAt": 1796121001814
       }
     },
     {
       "id": "develop",
       "group": "products",
       "nameKey": "component.develop",
-      "status": "major_outage",
+      "status": "operational",
       "message": "",
       "origin": {
         "ok": true,
-        "latencyMs": 53,
+        "latencyMs": 92,
         "reason": "Origin server (Jiangsu) reachable",
         "edge": "hangzhou",
-        "probedAt": 1796120700129
+        "probedAt": 1796121001778
       }
     },
     {
       "id": "docs",
       "group": "products",
       "nameKey": "component.docs",
-      "status": "major_outage",
+      "status": "operational",
       "message": "",
       "origin": {
         "ok": true,
-        "latencyMs": 51,
+        "latencyMs": 77,
         "reason": "Origin server (Jiangsu) reachable",
         "edge": "hangzhou",
-        "probedAt": 1796120700127
+        "probedAt": 1796121001763
       }
     },
     {
       "id": "reportaproblem",
       "group": "products",
       "nameKey": "component.reportaproblem",
-      "status": "major_outage",
+      "status": "operational",
       "message": "",
       "origin": {
         "ok": true,
-        "latencyMs": 52,
+        "latencyMs": 92,
         "reason": "Origin server (Jiangsu) reachable",
         "edge": "hangzhou",
-        "probedAt": 1796120700129
+        "probedAt": 1796121001778
       }
     },
     {
       "id": "sitemap",
       "group": "products",
       "nameKey": "component.sitemap",
-      "status": "major_outage",
+      "status": "operational",
       "message": "",
       "origin": {
         "ok": true,
-        "latencyMs": 52,
+        "latencyMs": 91,
         "reason": "Origin server (Jiangsu) reachable",
         "edge": "hangzhou",
-        "probedAt": 1796120700128
+        "probedAt": 1796121001779
       }
     },
     {
       "id": "admin",
       "group": "products",
       "nameKey": "component.admin",
-      "status": "major_outage",
+      "status": "operational",
       "message": "",
       "origin": {
         "ok": true,
-        "latencyMs": 51,
+        "latencyMs": 91,
         "reason": "Origin server (Jiangsu) reachable",
         "edge": "hangzhou",
-        "probedAt": 1796120700128
+        "probedAt": 1796121001779
       }
     },
     {
       "id": "survey",
       "group": "products",
       "nameKey": "component.survey",
-      "status": "major_outage",
+      "status": "operational",
       "message": "",
       "origin": {
         "ok": true,
-        "latencyMs": 51,
+        "latencyMs": 91,
         "reason": "Origin server (Jiangsu) reachable",
         "edge": "hangzhou",
-        "probedAt": 1796120700129
+        "probedAt": 1796121001779
       }
     }
   ],
-  "incidents": [
-    {
-      "id": "c95e1546-6d44-4fc6-9ef8-b6ae6222db22",
-      "title": "通行账户不可用",
-      "severity": "major",
-      "status": "investigating",
-      "impactComponents": [
-        "passport"
-      ],
-      "createdAt": 1796119383654,
-      "updatedAt": 1796119383654,
-      "resolvedAt": null,
-      "createdBy": "probe",
-      "updates": [
-        {
-          "id": "e15015b1-bba2-4129-be42-5d39c9d79a1b",
-          "status": "investigating",
-          "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
-          "createdAt": 1796119383654,
-          "createdBy": "probe"
-        }
-      ]
-    },
-    {
-      "id": "831efc97-6ba8-41fa-af1e-2df83543cd48",
-      "title": "开发者门户不可用",
-      "severity": "major",
-      "status": "investigating",
-      "impactComponents": [
-        "develop"
-      ],
-      "createdAt": 1796119383654,
-      "updatedAt": 1796119383654,
-      "resolvedAt": null,
-      "createdBy": "probe",
-      "updates": [
-        {
-          "id": "70a64430-c66f-4843-aec8-13334673b274",
-          "status": "investigating",
-          "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
-          "createdAt": 1796119383654,
-          "createdBy": "probe"
-        }
-      ]
-    },
-    {
-      "id": "7174492c-cede-4dc9-9af3-3648b7dc2ca5",
-      "title": "文档中心不可用",
-      "severity": "major",
-      "status": "investigating",
-      "impactComponents": [
-        "docs"
-      ],
-      "createdAt": 1796119383654,
-      "updatedAt": 1796119383654,
-      "resolvedAt": null,
-      "createdBy": "probe",
-      "updates": [
-        {
-          "id": "9324b593-abb8-42ec-a7f8-d012bf250438",
-          "status": "investigating",
-          "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
-          "createdAt": 1796119383654,
-          "createdBy": "probe"
-        }
-      ]
-    },
-    {
-      "id": "2e169365-9043-4302-995a-c4e96955caa5",
-      "title": "报告问题门户不可用",
-      "severity": "major",
-      "status": "investigating",
-      "impactComponents": [
-        "reportaproblem"
-      ],
-      "createdAt": 1796119383654,
-      "updatedAt": 1796119383654,
-      "resolvedAt": null,
-      "createdBy": "probe",
-      "updates": [
-        {
-          "id": "00d6c19e-679a-4e79-ac0b-f20984bc85bf",
-          "status": "investigating",
-          "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
-          "createdAt": 1796119383654,
-          "createdBy": "probe"
-        }
-      ]
-    },
-    {
-      "id": "1ff302d8-3831-4676-95bc-68577ea76418",
-      "title": "网页地图不可用",
-      "severity": "major",
-      "status": "investigating",
-      "impactComponents": [
-        "sitemap"
-      ],
-      "createdAt": 1796119383654,
-      "updatedAt": 1796119383654,
-      "resolvedAt": null,
-      "createdBy": "probe",
-      "updates": [
-        {
-          "id": "55953b87-2707-46d5-924b-ad707bc86e6c",
-          "status": "investigating",
-          "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
-          "createdAt": 1796119383654,
-          "createdBy": "probe"
-        }
-      ]
-    },
-    {
-      "id": "82015e64-714b-4fb5-a573-2dc1adf22c16",
-      "title": "管理台不可用",
-      "severity": "major",
-      "status": "investigating",
-      "impactComponents": [
-        "admin"
-      ],
-      "createdAt": 1796119383654,
-      "updatedAt": 1796119383654,
-      "resolvedAt": null,
-      "createdBy": "probe",
-      "updates": [
-        {
-          "id": "0d0c59b9-8a79-4791-922f-d91fe568f8f0",
-          "status": "investigating",
-          "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
-          "createdAt": 1796119383654,
-          "createdBy": "probe"
-        }
-      ]
-    },
-    {
-      "id": "d40c8d1b-611d-42ea-9ecf-0d0a289e126f",
-      "title": "问卷不可用",
-      "severity": "major",
-      "status": "investigating",
-      "impactComponents": [
-        "survey"
-      ],
-      "createdAt": 1796119383654,
-      "updatedAt": 1796119383654,
-      "resolvedAt": null,
-      "createdBy": "probe",
-      "updates": [
-        {
-          "id": "dfcffe22-3de8-4529-904d-305b6cf09687",
-          "status": "investigating",
-          "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
-          "createdAt": 1796119383654,
-          "createdBy": "probe"
-        }
-      ]
-    }
-  ],
+  "incidents": [],
   "maintenances": []
 }
