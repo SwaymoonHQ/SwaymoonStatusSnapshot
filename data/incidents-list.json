@@ -4,13 +4,13 @@
       "id": "fe7a4dfc-bc5a-4e35-93cf-e1da30032c65",
       "title": "通行账户不可用",
       "severity": "major",
-      "status": "investigating",
+      "status": "resolved",
       "impactComponents": [
         "passport"
       ],
       "createdAt": 1796110711196,
-      "updatedAt": 1796110711196,
-      "resolvedAt": null,
+      "updatedAt": 1796114481110,
+      "resolvedAt": 1796114481110,
       "createdBy": "probe",
       "updates": [
         {
@@ -19,6 +19,13 @@
           "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
           "createdAt": 1796110711196,
           "createdBy": "probe"
+        },
+        {
+          "id": "e77cbebb-9ac0-48ee-9f36-ff1b56c7b237",
+          "status": "resolved",
+          "body": "探针恢复：服务已连续可达超过一分钟。",
+          "createdAt": 1796114481110,
+          "createdBy": "probe"
         }
       ]
     },
@@ -26,13 +33,13 @@
       "id": "c9d9adff-2e42-4695-a280-5a26f3886586",
       "title": "开发者门户不可用",
       "severity": "major",
-      "status": "investigating",
+      "status": "resolved",
       "impactComponents": [
         "develop"
       ],
       "createdAt": 1796110711196,
-      "updatedAt": 1796110711196,
-      "resolvedAt": null,
+      "updatedAt": 1796114481110,
+      "resolvedAt": 1796114481110,
       "createdBy": "probe",
       "updates": [
         {
@@ -41,6 +48,13 @@
           "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
           "createdAt": 1796110711196,
           "createdBy": "probe"
+        },
+        {
+          "id": "b708cbd9-5921-4ff6-83c7-78526160ca0a",
+          "status": "resolved",
+          "body": "探针恢复：服务已连续可达超过一分钟。",
+          "createdAt": 1796114481110,
+          "createdBy": "probe"
         }
       ]
     },
@@ -48,13 +62,13 @@
       "id": "722227d8-23c2-4d4d-bf31-2d515a2ae2e6",
       "title": "文档中心不可用",
       "severity": "major",
-      "status": "investigating",
+      "status": "resolved",
       "impactComponents": [
         "docs"
       ],
       "createdAt": 1796110711196,
-      "updatedAt": 1796110711196,
-      "resolvedAt": null,
+      "updatedAt": 1796114481110,
+      "resolvedAt": 1796114481110,
       "createdBy": "probe",
       "updates": [
         {
@@ -63,6 +77,13 @@
           "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
           "createdAt": 1796110711196,
           "createdBy": "probe"
+        },
+        {
+          "id": "c3ea706e-9863-448a-83bf-c100ec6af10a",
+          "status": "resolved",
+          "body": "探针恢复：服务已连续可达超过一分钟。",
+          "createdAt": 1796114481110,
+          "createdBy": "probe"
         }
       ]
     },
@@ -70,13 +91,13 @@
       "id": "f2fd7b2d-28cd-4398-97cb-d4c31a9ede8c",
       "title": "报告问题门户不可用",
       "severity": "major",
-      "status": "investigating",
+      "status": "resolved",
       "impactComponents": [
         "reportaproblem"
       ],
       "createdAt": 1796110711196,
-      "updatedAt": 1796110711196,
-      "resolvedAt": null,
+      "updatedAt": 1796114481110,
+      "resolvedAt": 1796114481110,
       "createdBy": "probe",
       "updates": [
         {
@@ -85,6 +106,13 @@
           "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
           "createdAt": 1796110711196,
           "createdBy": "probe"
+        },
+        {
+          "id": "eab1244a-5899-41eb-ab1e-cf55b1a047fb",
+          "status": "resolved",
+          "body": "探针恢复：服务已连续可达超过一分钟。",
+          "createdAt": 1796114481110,
+          "createdBy": "probe"
         }
       ]
     },
@@ -92,13 +120,13 @@
       "id": "bddf4b50-dacc-49a1-8c54-d9cc007fb4a6",
       "title": "网页地图不可用",
       "severity": "major",
-      "status": "investigating",
+      "status": "resolved",
       "impactComponents": [
         "sitemap"
       ],
       "createdAt": 1796110711196,
-      "updatedAt": 1796110711196,
-      "resolvedAt": null,
+      "updatedAt": 1796114481110,
+      "resolvedAt": 1796114481110,
       "createdBy": "probe",
       "updates": [
         {
@@ -107,6 +135,13 @@
           "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
           "createdAt": 1796110711196,
           "createdBy": "probe"
+        },
+        {
+          "id": "2a1262bc-b467-44e7-83c1-eb385b62ad6c",
+          "status": "resolved",
+          "body": "探针恢复：服务已连续可达超过一分钟。",
+          "createdAt": 1796114481110,
+          "createdBy": "probe"
         }
       ]
     },
@@ -114,13 +149,13 @@
       "id": "35ce8a93-361f-433b-8e6e-63fde46a74e7",
       "title": "管理台不可用",
       "severity": "major",
-      "status": "investigating",
+      "status": "resolved",
       "impactComponents": [
         "admin"
       ],
       "createdAt": 1796110711196,
-      "updatedAt": 1796110711196,
-      "resolvedAt": null,
+      "updatedAt": 1796114481110,
+      "resolvedAt": 1796114481110,
       "createdBy": "probe",
       "updates": [
         {
@@ -129,6 +164,13 @@
           "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
           "createdAt": 1796110711196,
           "createdBy": "probe"
+        },
+        {
+          "id": "cab59947-74b4-416d-b74b-617c0b0352ee",
+          "status": "resolved",
+          "body": "探针恢复：服务已连续可达超过一分钟。",
+          "createdAt": 1796114481110,
+          "createdBy": "probe"
         }
       ]
     },
@@ -136,13 +178,13 @@
       "id": "c27abf61-3587-43bb-80c6-959f021413a9",
       "title": "问卷不可用",
       "severity": "major",
-      "status": "investigating",
+      "status": "resolved",
       "impactComponents": [
         "survey"
       ],
       "createdAt": 1796110711196,
-      "updatedAt": 1796110711196,
-      "resolvedAt": null,
+      "updatedAt": 1796114481110,
+      "resolvedAt": 1796114481110,
       "createdBy": "probe",
       "updates": [
         {
@@ -150,6 +192,13 @@
           "status": "investigating",
           "body": "探针自动检测（连续不可达超过一分钟）：Origin server (Jiangsu) unreachable",
           "createdAt": 1796110711196,
+          "createdBy": "probe"
+        },
+        {
+          "id": "3428ca4d-2729-44a1-92c6-3c2ca52c10b2",
+          "status": "resolved",
+          "body": "探针恢复：服务已连续可达超过一分钟。",
+          "createdAt": 1796114481110,
           "createdBy": "probe"
         }
       ]
