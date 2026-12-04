@@ -1,59 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-06",
-      "startAt": 1788624000000,
-      "endAt": 1788710400000,
-      "level": "major",
-      "incidents": [
-        {
-          "id": "3dadac7c-b4b9-4943-beb8-38dd47c6a236",
-          "title": "边缘节点（杭州）宕机事故",
-          "severity": "major"
-        },
-        {
-          "id": "97d0aa74-65cc-4af3-a5ac-e224676a8938",
-          "title": "边缘节点（杭州）宕机事故",
-          "severity": "major"
-        },
-        {
-          "id": "74f75ca0-b035-4d90-8af6-7cc3ad174a8a",
-          "title": "通行账户不可用",
-          "severity": "major"
-        },
-        {
-          "id": "813c749d-cb57-42f8-b93d-43975bd84b99",
-          "title": "开发者门户不可用",
-          "severity": "major"
-        },
-        {
-          "id": "f164cb8d-6191-42a9-b9fa-53bf5e9831a9",
-          "title": "文档中心不可用",
-          "severity": "major"
-        },
-        {
-          "id": "9fdb113a-84b4-490f-929a-9b1fc8c908b6",
-          "title": "报告问题门户不可用",
-          "severity": "major"
-        },
-        {
-          "id": "9f28ba01-2088-4156-a6e3-7b80b034d7a1",
-          "title": "网页地图不可用",
-          "severity": "major"
-        },
-        {
-          "id": "2ae237b5-6009-4f64-a973-3473c2dfa826",
-          "title": "管理台不可用",
-          "severity": "major"
-        },
-        {
-          "id": "2bcb1a5b-017f-4c04-809d-b73d659564ae",
-          "title": "问卷不可用",
-          "severity": "major"
-        }
-      ]
-    },
-    {
       "date": "2026-09-07",
       "startAt": 1788710400000,
       "endAt": 1788796800000,
@@ -6226,6 +6173,24 @@
         {
           "id": "82ad693d-2140-4dfb-b7ef-6a1caeff9910",
           "title": "问卷不可用",
+          "severity": "major"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "startAt": 1796400000000,
+      "endAt": 1796486400000,
+      "level": "major",
+      "incidents": [
+        {
+          "id": "3dadac7c-b4b9-4943-beb8-38dd47c6a236",
+          "title": "边缘节点（杭州）宕机事故",
+          "severity": "major"
+        },
+        {
+          "id": "97d0aa74-65cc-4af3-a5ac-e224676a8938",
+          "title": "边缘节点（杭州）宕机事故",
           "severity": "major"
         }
       ]
